@@ -41,7 +41,7 @@ Lorsque vous levez Caliburnus vers le ciel en appelant la lumière, la lame s'il
 
 Options :
 - La lumière éclatante révèle un secret, un trésor ou une opportunité.
-- Vous et tous vos alliés à portée #lointaine décochez une Condition.
+- Vous et tous vos alliés à portée #lointaine décochez un État.
 - Chaque malfaiteur à portée #lointaine subit 1d6 dégâts #sacrés #perçants.
 ## Victoire promise
 
@@ -60,7 +60,7 @@ OOOOO Cœur de pierre
 
 Vous pouvez lire les pensées superficielles des êtres doués de raison et vous concentrer sur une personne #proche pour sonder ses pensées les plus profondes. Pour l’action « Percer à jour » d’une personne #proche, cette concentration compte comme une conversation intime ou indiscrète.
 
-Vous ne cochez plus de Conditions. Lorsque vous devez le faire, vous pouvez soit cocher une case « Cœur de pierre » ci-dessus, soit verrouiller la Condition. Lorsque vous cochez la cinquième case « Cœur de pierre », videz la jauge et déverrouillez l’une des Capacités ci-dessous.
+Vous ne cochez plus d'États. Lorsque vous devez le faire, vous pouvez soit cocher une case « Cœur de pierre » ci-dessus, soit verrouiller l'État. Lorsque vous cochez la cinquième case « Cœur de pierre », videz la jauge et déverrouillez l’une des Capacités ci-dessous.
 ## Maître des marionnettes
 
 Lorsque vous touchez quelqu’un peau contre peau et lui imposez votre esprit, lancez +SAG.

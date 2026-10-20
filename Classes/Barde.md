@@ -40,7 +40,7 @@ Vous vous exprimez et touchez les autres grâce à un talent artistique particul
 
 Options :
 
-- Émouvoir — Un membre du public décoche un état marqué.
+- Émouvoir — Un membre du public décoche un État marqué.
 - Tisser des liens — Un PJ membre du public marque 1 point de Profondeur avec vous.
 - Créer — Récupérez une utilisation d'Aperçu de votre art.
 - Éblouir — Un PNJ membre du public vous offre un cadeau ou tente de vous rencontrer en privé (au choix du MJ).
@@ -204,7 +204,7 @@ Panache
 - [ ] .
 - [ ] .
 
-Une fois par scène, lorsque vous agissez de manière inutilement théâtrale, cochez un état et réinitialisez votre Panache à une valeur égale à votre CHA.
+Une fois par scène, lorsque vous agissez de manière inutilement théâtrale, cochez un État et réinitialisez votre Panache à une valeur égale à votre CHA.
 
 Tant que vous possédez du Panache, lorsque vous Échangez des coups avec une arme de type #précis, vous pouvez lancer les dés en ajoutant votre CHA (au lieu de la DEX) et dépenser 1 point de Panache pour obtenir l'avantage sur ce jet.
 ### Braver le danger

@@ -124,23 +124,23 @@ Vous gagnez la Manoeuvre de départ du Mage « Tisser les arcanes », mais vous 
 
 Si vous possédez déjà cette Manoeuvre, ajoutez plutôt les verbes « faire détoner » et « amplifier » au répertoire de l'école d'Évocation ; de plus, lorsque vous campez, vous pouvez toujours cocher Évocation en plus de vos écoles préparées habituelles.
 
-Réserves mentales — Vous pouvez cocher un état pour préparer instantanément une école de magie, dans la limite de votre quota habituel.
+Réserves mentales — Vous pouvez cocher un État pour préparer instantanément une école de magie, dans la limite de votre quota habituel.
 ### Contingence
 
-Cochez 1 à 3 états, puis choisissez un sort ou une capacité auxquels vous avez accès et que vous pourriez raisonnablement préparer à l'avance. Définissez également une circonstance précise. Lorsque cette circonstance survient, lancez les dés + les états cochés ; utilisez le résultat pour résoudre le sort ou la capacité.
+Cochez 1 à 3 États, puis choisissez un sort ou une capacité auxquels vous avez accès et que vous pourriez raisonnablement préparer à l'avance. Définissez également une circonstance précise. Lorsque cette circonstance survient, lancez les dés + les États cochés ; utilisez le résultat pour résoudre le sort ou la capacité.
 ### Manteau élémentaire
 
-Cochez 1 à 3 états pour invoquer un manteau composé de l'un des éléments suivants. Remplacez X par le nombre d'états cochés :
+Cochez 1 à 3 États pour invoquer un manteau composé de l'un des éléments suivants. Remplacez X par le nombre de États cochés :
 - flammes en cascade — Jusqu'à X adversaires vous infligeant des dégâts subissent Xd6 dégâts
 - vêtements de glace — Jusqu'à X adversaires vous infligeant des dégâts subissent un désavantage sur leurs jets de dégâts
 - protubérances rocheuses — Ajoutez +X à votre armure pour X attaques
 - bourrasque sauvage — Vous pouvez vous déplacer sans entrave jusqu'à une portée « proche », X fois
 ### Boule de feu instantanée !
 
-Cochez 1 à 3 états, puis choisissez une cible à portée « proche » ; la cible et tous ceux à portée « contact » d'elle subissent Xd6 dégâts de type #perforant , où X est le nombre d'états cochés.
+Cochez 1 à 3 États, puis choisissez une cible à portée « proche » ; la cible et tous ceux à portée « contact » d'elle subissent Xd6 dégâts de type #perforant , où X est le nombre de États cochés.
 ### Arme de puissance
 
-Lorsque vous façonnez une énergie élémentaire sous la forme d'une arme, cochez 1 à 3 états et lancez les dés + les états cochés.
+Lorsque vous façonnez une énergie élémentaire sous la forme d'une arme, cochez 1 à 3 États et lancez les dés + les États cochés.
 
 - Sur un 10+, choisissez deux des étiquettes suivantes.
 - Sur un 7-9, une seule :
@@ -183,13 +183,13 @@ Si vous possédez déjà cette capacité, ajoutez plutôt les verbes « corrompr
 Se relever et servir — Lorsque vous tuez une créature vivante avec un sort, vous pouvez créer une goule, un squelette ou un zombie à partir de son cadavre (2 PV, inflige 1 dégât). Les morts-vivants que vous créez vous sont loyaux et obéissent à vos ordres, bien que seuls ceux dotés d'une intelligence (ce qui n'est pas le cas de ceux-ci) puissent comprendre des tâches complexes.
 ### Un fantôme au festin
 
-Lorsque vous tuez une créature vivante avec un sort, au lieu de créer quelque chose à partir de son cadavre, vous pouvez créer un fantôme, une ombre ou un spectre à partir de son âme (1 PV, inflige 2 dégâts #perforant  | #invisible #immatériel). Si vous cochez un état, vous pouvez créer deux morts-vivants : l'un à partir du corps et l'autre à partir de l'âme.
+Lorsque vous tuez une créature vivante avec un sort, au lieu de créer quelque chose à partir de son cadavre, vous pouvez créer un fantôme, une ombre ou un spectre à partir de son âme (1 PV, inflige 2 dégâts #perforant  | #invisible #immatériel). Si vous cochez un État, vous pouvez créer deux morts-vivants : l'un à partir du corps et l'autre à partir de l'âme.
 ### L'énergie vitale est une ressource
 
 Lorsque vous Lancez un sort, sur un résultat de 7-9, vous pouvez choisir ceci à la place :
 - cela draine votre énergie vitale ; subissez 1 dégât #perforant .
 
-Lorsque vous vous harmonisez avec les liens éthérés qui soumettent vos morts-vivants à votre volonté, vous pouvez cocher un état, puis redistribuer les PV entre vous et l'un de vos morts-vivants à portée de #main , comme bon vous semble.
+Lorsque vous vous harmonisez avec les liens éthérés qui soumettent vos morts-vivants à votre volonté, vous pouvez cocher un État, puis redistribuer les PV entre vous et l'un de vos morts-vivants à portée de #main , comme bon vous semble.
 ### Sanctuaire de la non-vie
 
 Lorsque vous entreprenez d'imprégner un lieu d'une puissance impie, considérez l'action comme « Accomplir un rituel », mais vous pouvez sacrifier une personne vivante ou deux de vos propres morts-vivants pour annuler chaque exigence — sauf la dernière.

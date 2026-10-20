@@ -68,7 +68,7 @@ Lorsque votre compagnon animal vous aide, décrivez comment, puis choisissez une
 
 En général, vous contrôlez et incarnez votre compagnon animal en même temps que votre propre personnage. S'il est séparé de vous ou affecté par son défaut, le MJ peut en prendre le contrôle temporairement.
 
-Votre compagnon animal n'a pas de points de vie. Lorsqu'il est blessé, vous cochez une Condition ou décrivez comment il quitte la scène.
+Votre compagnon animal n'a pas de points de vie. Lorsqu'il est blessé, vous cochez un État ou décrivez comment il quitte la scène.
 # Equipement et apparence
 
 - Choisissez une arme (ou créez-en une nouvelle avec le MJ) :
@@ -139,9 +139,9 @@ Loyauté ◯ ◯ ◯
 Lorsque vous réentraînez votre compagnon animal, vous pouvez aussi changer son Point faible. Après avoir aidé votre compagnon animal à travailler sur son Point faible, gagnez 1 point de Loyauté (max. 3). Vous pouvez dépenser de la Loyauté pour obtenir un Entraînement spécial non coché jusqu'à la fin de la scène.
 ### Âmes sœurs
 
-Lorsque vous Campez, votre compagnon animal décoche l'une de vos Conditions (au choix).
+Lorsque vous Campez, votre compagnon animal décoche l'un de vos États (au choix).
 
-Soutien émotionnel — Choisissez une Condition maintenant ; ignorez ses pénalités tant que votre compagnon animal est avec vous. Vous pouvez changer la Condition choisie lorsque vous le réentraînez.
+Soutien émotionnel — Choisissez un État maintenant ; ignorez ses pénalités tant que votre compagnon animal est avec vous. Vous pouvez changer l'État choisi lorsque vous le réentraînez.
 ### Compagnon supérieur
 
 Votre compagnon animal peut avoir deux Entraînements spéciaux (au lieu d'un) et peut aussi choisir parmi les suivants :
@@ -201,7 +201,7 @@ Quel que soit le résultat, passez directement au moment où vous rejoignez vos 
 - La faune sauvage ne vous prendra pas pour proie et ne fuira pas devant vous ou vos alliés.
 - Lorsque vous vous faufilez en vous fondant dans le décor, considérez un ✴7-9 comme un ✴10+.
 - Lorsque vous déterrez des secrets, si le secret est lié à l'environnement (ex. : corruption, particularité, habitant habituel, etc.), considérez un ✴6- comme un ✴7-9.
-- Lorsque vous entreprenez un voyage périlleux en tant que meneur, obtenez +1 au jet et effacez un état. Si un autre PJ est le meneur, gagnez 1 point de Profondeur avec lui s'il sollicite votre avis.
+- Lorsque vous entreprenez un voyage périlleux en tant que meneur, obtenez +1 au jet et décochez un État. Si un autre PJ est le meneur, gagnez 1 point de Profondeur avec lui s'il sollicite votre avis.
 ### Marque du chasseur
 
 Une fois par session, lorsque vous vous concentrez sur la traque d'un individu, bénéficiez des avantages suivants lors de vos interactions avec lui jusqu'à la fin de la session :
@@ -209,7 +209,7 @@ Une fois par session, lorsque vous vous concentrez sur la traque d'un individu, 
 - Obtenez l'avantage sur les manœuvres lancées pour le poursuivre directement.
 - Lorsque vous étalez votre savoir à son sujet, obtenez +1 au jet.
 - La première fois que vous lui infligez des dégâts durant cette session, ceux-ci sont au maximum.
-- Lorsque vous le capturez ou le vainquez, décochez une Condition.
+- Lorsque vous le capturez ou le vainquez, décochez un État.
 ### Voyageur hors pair
 
 Lorsque vous utilisez « Lecture du terrain », si vous passez beaucoup de temps à explorer (jours ou semaines), faites un choix supplémentaire. Quel que soit le temps passé,

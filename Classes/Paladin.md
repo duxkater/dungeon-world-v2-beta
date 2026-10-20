@@ -43,10 +43,10 @@ Vous commencez avec les cinq serments suivants déjà cochés. Tant que vous res
 - [ ] **Bravoure** (Toujours le premier à entrer, le dernier à sortir). Lorsque vous bravez le danger, traitez tout résultat ✷6- comme un ✷7-9.
 - [ ] **Miséricorde** (Ne jamais ôter la vie). ◯ ◯ ◯ ◯ ◯ ◯ utilisations. Nombre max. d'utilisations égal à deux fois votre SAG (min. 1). Cochez une case pour toucher quelqu'un à mains nues et lui rendre 1 PV. Récupérez toutes les utilisations en établissant le camp.
 - [ ] **Protection** (Ne jamais laisser un innocent mourir en votre présence). Vos armes infligent des dégâts #sacrés et ajoutent +1 à votre armure.
-- [ ] **Pureté** (Ne jamais tromper ni mentir). Vous êtes immunisé contre toutes les maladies et pouvez cocher un état pour guérir la maladie d'une autre personne.
-- [ ] **Châtiment** (Ne jamais laisser un malfaiteur impuni). Vous pouvez cocher un état pour percevoir les créatures aux intentions malveillantes situées à portée #proche. Lorsque vous désignez une cible comme ayant des intentions malveillantes, celle-ci subit désormais 1d4 dégâts #perçants chaque fois qu'elle inflige des dégâts à vous ou à vos alliés #au_contact.
+- [ ] **Pureté** (Ne jamais tromper ni mentir). Vous êtes immunisé contre toutes les maladies et pouvez cocher un État pour guérir la maladie d'une autre personne.
+- [ ] **Châtiment** (Ne jamais laisser un malfaiteur impuni). Vous pouvez cocher un État pour percevoir les créatures aux intentions malveillantes situées à portée #proche. Lorsque vous désignez une cible comme ayant des intentions malveillantes, celle-ci subit désormais 1d4 dégâts #perçants chaque fois qu'elle inflige des dégâts à vous ou à vos alliés #au_contact.
 
-Lorsque vous rompez un serment (à votre discrétion), décochez ce serment et verrouillez une Condition. Lorsque vous trouvez un moyen d'expier votre faute (également à votre discrétion), décochez une Condition et cochez à nouveau le serment rompu.
+Lorsque vous rompez un serment (à votre discrétion), décochez ce serment et verrouillez un État. Lorsque vous trouvez un moyen d'expier votre faute (également à votre discrétion), décochez un État et cochez à nouveau le serment rompu.
 # Equipement et apparence
 
 - Choisissez une arme (ou créez-en une nouvelle avec le MJ) :
@@ -58,7 +58,7 @@ Lorsque vous rompez un serment (à votre discrétion), décochez ce serment et v
 	- équipement d'aventure (utilisations ◯◯◯) : cochez pour fouiller et trouver un objet courant utile
 	- demi-armure de plaques (réduction de dégâts 2 : réduit les dégâts subis de 2, jusqu'à un minimum de 1 ; prérequis : FOR +2)
 	- javelines (dégâts 1d4) #munitions #proche #jetable
-	- potion de soin (utilisation ◯) : cochez pour récupérer la moitié de vos PV max ou décocher une Condition verrouillée
+	- potion de soin (utilisation ◯) : cochez pour récupérer la moitié de vos PV max ou décocher un État verrouillé
 	- provisions (utilisations ◯◯◯) : cochez une fois lors d'une action de Réconfort ou de Soutien pour transformer un « Non » en « Oui »
 
 Concernant votre apparence, choisissez une option par ligne (ou une autre de votre choix) :
@@ -165,19 +165,19 @@ Lorsque vous offrez à un ennemi vaincu l'occasion de changer de voie, présente
 ### « Pour l'honneur de... »
 
 Une fois par session, lorsque vous adoptez une forme héroïque liée à vos Origines, choisissez des avantages parmi la liste ci-dessous (jusqu'à un nombre égal à votre CHA). Ces avantages durent jusqu'à ce que vous affrontiez la mort, atteigniez votre limite ou que la scène se termine (selon la première éventualité)
-- Tous les alliés témoins de la scène décochent une Condition
+- Tous les alliés témoins de la scène décochent un État
 - Tous les ennemis témoins ignorent vos alliés pour l'instant et vous considèrent comme la menace principale
 - Réduisez de moitié (arrondi à l'inférieur) les dégâts infligés par des PNJ malintentionnés 
 - Votre FOR passe à +3
 ### Présence inspirante
 
 Lorsque vous ralliez vos alliés en faisant preuve de détermination, lancez +CHA.
-- Sur un 10+, ils décochent tous une Condition.
-- Sur un 7-9, vous pouvez cocher une Condition pour permettre à un nombre d'alliés égal à votre CHA de décocher un Condition.
+- Sur un 10+, ils décochent tous un État.
+- Sur un 7-9, vous pouvez cocher un État pour permettre à un nombre d'alliés égal à votre CHA de décocher un État.
 - Sur un 6-, votre action est ignorée ; cochez 1 PX et le MJ effectue une Manœuvre.
 ### Vous ne me briserez pas
 
-Lorsque vous atteignez votre limite, vous pouvez également choisir parmi les options ci-dessous. Si vous le faites, vous ne décochez qu'un nombre de Conditions égal à votre CHA, mais vous pouvez cocher 1 point de Profondeur avec un PJ qui vous a aidé :
+Lorsque vous atteignez votre limite, vous pouvez également choisir parmi les options ci-dessous. Si vous le faites, vous ne décochez qu'un nombre d'États égal à votre CHA, mais vous pouvez cocher 1 point de Profondeur avec un PJ qui vous a aidé :
 - En colère — Faites une démonstration de force ou attaquez violemment vos ennemis
 - Distrait — Suivez une piste ou une quête secondaire
 - Épuisé — Sonnez la retraite ou faites un sacrifice personnel
@@ -190,9 +190,9 @@ Lorsque vous atteignez votre limite, vous pouvez également choisir parmi les op
 
 Lorsque vous vous consacrez à une quête pour votre suzerain, décrivez-la.
 
-Si vous avez déjà une quête, effacez-la et cochez une Condition. Ensuite, cochez des bénédictions à hauteur de votre SAG. Elles perdurent tant que vous restez fidèle à votre quête et peuvent être modifiées lorsque vous Établissez le camp. Lorsque vous Terminez la session, cochez 1 PX si vous avez accompli des progrès significatifs dans votre quête.
+Si vous avez déjà une quête, effacez-la et cochez un État. Ensuite, cochez des bénédictions à hauteur de votre SAG. Elles perdurent tant que vous restez fidèle à votre quête et peuvent être modifiées lorsque vous Établissez le camp. Lorsque vous Terminez la session, cochez 1 PX si vous avez accompli des progrès significatifs dans votre quête.
 
-Lorsque vous terminez votre quête, cochez 2 PX, récupérez tous vos PV, décochez une Condition verrouillée et perdez vos bénédictions.
+Lorsque vous terminez votre quête, cochez 2 PX, récupérez tous vos PV, décochez un État verrouillé et perdez vos bénédictions.
 - [ ] Dévouement ardent — Vous connaissez la direction de votre quête
 - [ ] Corps immaculé — Vous êtes immunisé contre un type de danger spécifique (feu, chute, flèches, etc.)
 - [ ] Langue d'or — Vous pouvez communiquer avec tout être doué de raison
@@ -208,8 +208,8 @@ Lorsque vous tentez de rejoindre une faction ou de vous allier à elle, ou de de
 ### Jeter le gant
 
 Lorsque vous exigez un duel en tête-à-tête en réponse à une insulte, votre adversaire ne peut pas refuser, mais il peut désigner un remplaçant, proposer des conditions ou ajouter des complications (au choix du MJ).
-De plus, lorsque vous entamez le duel, décochez des Conditions à hauteur de votre SAG.
+De plus, lorsque vous entamez le duel, décochez des États à hauteur de votre SAG.
 ### Écuyer de confiance
 
-Vous avez à votre service un jeune PNJ qui porte vos affaires, s'occupe de vos besoins et apprend à combattre (dégâts 1d4). Lorsqu'il subit des blessures, cochez une Condition. Une fois par séance, lorsque vous lui enseignez une leçon, Défiez le danger +SAG.
+Vous avez à votre service un jeune PNJ qui porte vos affaires, s'occupe de vos besoins et apprend à combattre (dégâts 1d4). Lorsqu'il subit des blessures, cochez un État. Une fois par séance, lorsque vous lui enseignez une leçon, Défiez le danger +SAG.
 - Sur un 7+, il gagne 1 PX. Lorsque l'écuyer a accumulé 5 PX, il est prêt. Vous gagnez un niveau lorsque vous le parrainez et qu'il part pour devenir lui-même paladin. Vous perdez l'accès à cette capacité jusqu'à ce que vous preniez un nouvel écuyer.

@@ -80,7 +80,7 @@ L'expression « tout effet relevant du ou des domaines de votre divinité » est
 - Choisissez deux objets parmi :
 	- fioles d’eau bénite #sacré #contact ○ ○ ○ utilisations. Cochez pour ignorer toutes les résistances d’un ennemi de votre divinité jusqu’à la fin de la scène
 	- armure de cuir (réduction de dégâts de 1 : réduit tous les dégâts subis de 1, jusqu’à un minimum de 1). Force minimale de +1 pour une utilisation optimale
-	- soins ○ ○ utilisations. Cochez pour permettre à quelqu’un de doubler les PV récupérés lors de sa prochaine guérison ou pour soigner un état ou une affliction
+	- soins ○ ○ utilisations. Cochez pour permettre à quelqu’un de doubler les PV récupérés lors de sa prochaine guérison ou pour soigner un État ou une affliction
 	- fournitures pieuses ○ ○ ○ utilisations. Cochez pour fouiller et trouver un objet lié au culte de votre divinité, comme des bougies, un encensoir, de l’encens ou des vêtements liturgiques
 	- provisions ○ ○ ○ utilisations. Cochez une fois lors d’une action « Réconforter et soutenir » pour transformer un « Non » en « Oui »
 
@@ -140,7 +140,7 @@ Si vous possédez déjà « Invoquer le divin », ajoutez le domaine de la Vie �
 ### Éveille-toi ! L'ombre s'est dissipée
 
 Lorsque quelqu'un d'autre affronte la Mort en votre présence, vous pouvez négocier avec elle et offrir à l'autre personnage-joueur l'option suivante :
-- Réanimé — Vous n'êtes plus sans défense et vous récupérez la moitié de vos PV maximum. Vous conservez toutefois un état après avoir affronté la Mort.
+- Réanimé — Vous n'êtes plus sans défense et vous récupérez la moitié de vos PV maximum. Vous conservez toutefois un État après avoir affronté la Mort.
 S'il choisit cette option, vous ne pouvez plus utiliser cette technique tant que vous n'avez pas honoré votre marché avec la Mort.
 ### Je le porte pour toi
 
@@ -150,7 +150,7 @@ Lorsque vous touchez une autre personne et vous offrez en sacrifice, réduisez d
 ### Visage d'ange
 
 Personne ne vous attaquera directement et sans provocation, à moins de vous avoir vu vous battre ou d'avoir un compte à régler avec vous.
-Lorsque vous « Tirez les ficelles », vous avez accès à l'approche suivante :
+Lorsque vous Manipulez, vous avez accès à l'approche suivante :
 - Si vous les implorez de renoncer à la violence, ils pourraient s'en aller sur-le-champ ou changer d'avis plus tard.
 ### Soins de groupe
 

@@ -41,7 +41,7 @@ Lorsque vous vous transformez en une bête que vous avez déjà rencontrée, dé
 - robuste et fort — Armure 2, dégâts 1d8 #corps-à-corps #proche
 
 - Sur un 10+, cela fonctionne et vous bénéficiez des avantages de l'adaptation.
-- Sur un 7-9, cela fonctionne, mais le MJ vous indique ce qui dicte vos instincts ; cédez-y immédiatement ou cochez une Condition pour y résister.
+- Sur un 7-9, cela fonctionne, mais le MJ vous indique ce qui dicte vos instincts ; cédez-y immédiatement ou cochez un État pour y résister.
 - Sur un 6-, cela fonctionne, mais vous en perdez temporairement le contrôle ; cochez 1 PX et le MJ effectue une Manœuvre.
 
 Sous votre forme animale, vous ne pouvez communiquer avec personne, sauf avec les autres PJ. Vous pouvez reprendre votre forme normale à tout moment tant que vous gardez le contrôle, mais vous devez obligatoirement le faire à la fin de la scène.
@@ -56,7 +56,7 @@ Sous votre forme animale, vous ne pouvez communiquer avec personne, sauf avec le
 	- équipement d'aventure ◯◯◯ utilisations. Cochez cette case pour fouiller votre équipement et trouver un objet courant utile
 	- fioles alchimiques ◯◯◯ utilisations. Cochez cette case pour en sortir une fiole de l'un des types suivants : acide, feu ou fumée
 	- remèdes ◯◯ utilisations. Cochez cette case pour permettre à quelqu'un de doubler les PV qu'il récupérera ensuite, ou pour soigner une maladie ou un poison mineur
-	- potion de soin ◯ utilisation. Cochez cette case pour récupérer la moitié de vos PV max ou pour dissiper un état verrouillé
+	- potion de soin ◯ utilisation. Cochez cette case pour récupérer la moitié de vos PV max ou pour dissiper un État verrouillé
 	- vivres ◯◯◯ utilisations. Cochez une fois pendant une action de Réconfort ou de Soutien pour transformer un « Non » en « Oui »
 
 Concernant votre apparence, choisissez une option par ligne (ou une autre de votre choix) :
@@ -126,7 +126,7 @@ Options :
 - Ils vous protègent, vous ou la nature, d'une menace imminente
 ### Communion avec la nature
 
-Lorsque vous passez du temps à communier avec les esprits de la nature, posez une des questions ci-dessous concernant la région où vous vous trouvez, ou posez-les toutes mais cochez une Condition après avoir entendu les réponses. Le MJ répondra honnêtement.
+Lorsque vous passez du temps à communier avec les esprits de la nature, posez une des questions ci-dessous concernant la région où vous vous trouvez, ou posez-les toutes mais cochez un État après avoir entendu les réponses. Le MJ répondra honnêtement.
 
 - Quelque chose ici menace-t-il le monde naturel ?
 - Quel danger ou ennemi présent ici devrions-nous connaître ?
@@ -143,13 +143,13 @@ Lorsque vous lancez un sort en invoquant l'aide des esprits de la nature, si la 
 ### Œil du ciel
 
 Vous entretenez un lien particulier avec le(s) soleil(s), la/les lune(s) et les étoiles. Vous connaissez toujours l'heure et la date, et vous ne pouvez jamais vous perdre tant que vous voyez le ciel.
-Lorsque vous êtes à l'extérieur de jour, ignorez le désavantage lié à l'état *Effrayé* et gagnez +1 en Armure.
-Lorsque vous êtes à l'extérieur de nuit, ignorez le désavantage lié à l'état *Insécure* et infligez +1 dégât.
+Lorsque vous êtes à l'extérieur de jour, ignorez le désavantage lié à l'État *Effrayé* et gagnez +1 en Armure.
+Lorsque vous êtes à l'extérieur de nuit, ignorez le désavantage lié à l'État *Insécure* et infligez +1 dégât.
 ### Augure
 
 Lorsque vous lisez l'avenir écrit dans les étoiles, vous pouvez concentrer votre lecture sur un lieu ou une personne spécifique ; lancez +SAG, puis le MJ révèle un événement important qui se produira bientôt.
 - Sur un 10+, vous pouvez poser une question supplémentaire.
-- Sur un 7-9, la vision est troublante ; cochez une Condition.
+- Sur un 7-9, la vision est troublante ; cochez un État.
 - Sur un 6-, l'événement implique le destin funeste d'un allié (PJ ou PNJ) ; le MJ en précise la nature, mais vous pouvez alors détourner ce sort pour qu'il s'abatte sur vous à la place. Quiconque subit ce destin funeste subit un désavantage à tous ses jets durant l'événement.
 ### Prophète de malheur
 
@@ -163,12 +163,12 @@ Lorsque vous proclamez le destin imminent d'un ennemi, lancez +SAG.
 ### Prévisionniste
 
 Après avoir réussi l'action « Établir le campement », choisissez le temps qu'il fait parmi la liste ci-dessous. Il perdure jusqu'à ce que quelqu'un le modifie, que vous utilisiez à nouveau cette technique ou que vous quittiez la région. Vous et tous vos compagnons bénéficiez des avantages liés à ce temps.
-- ciel dégagé — Décochez une Condition lorsque cette option est choisie
+- ciel dégagé — Décochez un État lorsque cette option est choisie
 - ciel couvert — Ne subissez pas l'effet d'épuisement
 - pluie, brouillard ou neige — Gagnez un avantage pour vous Faufiler à l'extérieur
 ### Scion du lever et du coucher du soleil
 
-Lorsque vous êtes à l'extérieur à l'aube ou au crépuscule, bénéficiez des avantages diurnes et nocturnes de L'Œil du ciel. En vous concentrant sur votre lien avec les corps célestes, vous pouvez cocher une Condition pour considérer que la scène se déroule en extérieur, à l'aube ou au crépuscule.
+Lorsque vous êtes à l'extérieur à l'aube ou au crépuscule, bénéficiez des avantages diurnes et nocturnes de L'Œil du ciel. En vous concentrant sur votre lien avec les corps célestes, vous pouvez cocher un État pour considérer que la scène se déroule en extérieur, à l'aube ou au crépuscule.
 ## Cœur sauvage
 
 *Adepte de la voie la plus ancienne, sauvage et las comme les bêtes.*
@@ -198,7 +198,7 @@ Choisissez un type de créature sauvage (ex. : ours, aigles, loups). Par défaut
 
 - échanger des cadeaux — Récupérez une utilisation consommée d'un objet
 - écouter leurs histoires — Apprenez quelque chose sur un danger ou un obstacle proche comme si vous aviez obtenu un ✷7-9 sur *Étaler son savoir*
-- se détendre et se ressourcer — Décochez une Condition
+- se détendre et se ressourcer — Décochez un État
 ### Rumeur de la terre
 
 Lorsque vous *Déterrez des secrets* ou *Percez à jour* en interrogeant des créatures sauvages à proximité, vous pouvez lancer +CHA. Les créatures sauvages n'ont pas besoin de faire l'objet de votre action « Déterrer des secrets » ou « *Percer à jour* » pour que vous puissiez bénéficier de cet avantage. Par exemple, vous pourriez « Déterrer des secrets » concernant un politicien corrompu en demandant aux rats de sa cave ce qu'ils ont entendu.

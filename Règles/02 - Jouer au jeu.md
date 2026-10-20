@@ -133,7 +133,7 @@ Au lieu d'utiliser une Caractéristique, certaines Actions vous posent des quest
 
 Le MJ ne lance les dés de dégâts que pour les personnages qu'il incarne (les PNJ). Si les PJ agissent pour résoudre une situation impliquant, affectant ou opposant un PNJ, ce sont les actions et les jets des PJ qui détermineront l'issue des actions du PNJ.
 
-Ainsi, par exemple, si un PJ « Échange des coups » avec un PNJ, selon le résultat du jet et les décisions du joueur, le PNJ pourrait infliger les dégâts déterminés par le jet du MJ (ou le maximum/minimum possible), ou bien le PJ devra cocher un État, le PNJ pourra saisir une opportunité éphémère, ou encore le PJ perdra ou brisera un objet.
+Ainsi, par exemple, si un PJ « Échange des coups » avec un PNJ, selon le résultat du jet et les décisions du joueur, le PNJ pourrait infliger les dégâts déterminés par le jet du MJ (ou le maximum/minimum possible), ou bien le PJ devra cocher un état, le PNJ pourra saisir une opportunité éphémère, ou encore le PJ perdra ou brisera un objet.
 
 Lorsqu'un PJ interagit avec un PNJ de manière non agressive, les actions du PNJ sont déterminées par les paramètres de la Manœuvre déclenchée par le PJ, comme les informations révélées par les questions de « Percer à jour », ou le fait d'amener un PNJ à agir d'une certaine manière en réussissant à « Tirer les ficelles ».
 ## Avantage et Désavantage

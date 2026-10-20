@@ -33,15 +33,15 @@ Autrefois, j'étais ........
 # Manœuvre de départ
 ## Rage !
 
-Lorsque vous **entrez en rage**, cochez l'état « En colère ». Lorsque vous vous calmez, vous pouvez cocher un autre état pour décocher « En colère ».
+Lorsque vous **entrez en rage**, cochez l'État « En colère ». Lorsque vous vous calmez, vous pouvez cocher un autre État pour décocher « En colère ».
 
 Tant que vous êtes « En colère », vous bénéficiez des avantages et subissez les pénalités suivants :
 
 - Lorsque vous infligez des dégâts max, augmentez-les de votre valeur de Force (FOR).
-- Ignorez les pénalités liées aux états lorsque vous effectuez les actions « Échanger des coups » (+FOR) ou « Défier le danger » (+FOR).
-- Chaque fois que vous devriez cocher un état (y compris en vous calmant), vous pouvez choisir de subir à la place 1d4 dégâts #perforant.
+- Ignorez les pénalités liées aux États lorsque vous effectuez les actions « Échanger des coups » (+FOR) ou « Défier le danger » (+FOR).
+- Chaque fois que vous devriez cocher un État (y compris en vous calmant), vous pouvez choisir de subir à la place 1d4 dégâts #perforant.
 - Vous ne pouvez pas bénéficier de la protection d'une armure (vous pouvez toutefois toujours porter un bouclier).
-- Si vous ne donnez pas libre cours à votre rage au moins une fois au cours d'une scène (généralement en attaquant quelqu'un ou quelque chose), cochez un état supplémentaire à la fin de cette scène.
+- Si vous ne donnez pas libre cours à votre rage au moins une fois au cours d'une scène (généralement en attaquant quelqu'un ou quelque chose), cochez un État supplémentaire à la fin de cette scène.
 # Equipement et apparence
 
 - Choisissez une arme (ou créez-en une nouvelle avec le MJ) :
@@ -103,11 +103,11 @@ Obtenez Rage ! (Manoeuvre de départ du Barbare).
 
 Si vous possédez déjà Rage !, vous bénéficiez des avantages et subissez les inconvénients supplémentaires suivants :
 - Ajoutez votre FOR à votre armure.
-- Lorsque vous vous calmez, cochez un état supplémentaire.
+- Lorsque vous vous calmez, cochez un État supplémentaire.
 - Lorsque vous Échangez des coups, vous et votre adversaire bénéficiez de l'avantage sur vos jets de dégâts.
 ### Ongles rouges
 
-Une fois par session, lorsque vous passez à l'état « Ensanglanté », décochez un état.
+Une fois par session, lorsque vous passez à l'État « Ensanglanté », décochez un État.
 Tant que vous êtes « Ensanglanté », augmentez de 1 tous les dégâts que vous infligez.
 Lorsque vous infligez des dégâts à un ennemi « Ensanglanté », ces dégâts sont de type #perforant.
 ### Visage glaçant
@@ -121,19 +121,19 @@ Lorsque vous libérez la bête qui sommeille en vous alors que vous êtes en col
 - Sanglier. Vous résistez à la peur, à la terreur et à l'intimidation, même d'origine surnaturelle.
 - Loup. Augmentez d'un cran la taille de vos dés de dégâts.
 
-Dompter la bête exige un effort considérable ; cochez un état.
+Dompter la bête exige un effort considérable ; cochez un État.
 ### Quand je le dirais
 
 Lorsque vous affrontez la Mort alors que vous êtes en colère, vous pouvez également choisir l'option ci-dessous.
 
-- Cracher au visage de la Mort. Récupérez tous vos PV ; vous ne devenez pas Sans défense et ne verrouillez aucun état.
+- Cracher au visage de la Mort. Récupérez tous vos PV ; vous ne devenez pas Sans défense et ne verrouillez aucun État.
 
 Une fois cela fait, vous perdez l'accès à cette Manoeuvre jusqu'à ce que vous la choisissiez à nouveau comme progression.
 ## Étranger
 *On ne peut pas arracher la terre natale du…*
 ### D'où je viens…
 
-Lorsque vous racontez à quelqu'un une histoire inédite au sujet de votre terre natale (ou de ses coutumes, récits, traditions, etc.), cochez une question ci-dessous, répondez-y et décochez un état. Une fois les cinq questions cochées, gagnez 1 XP et décochez toutes les questions.
+Lorsque vous racontez à quelqu'un une histoire inédite au sujet de votre terre natale (ou de ses coutumes, récits, traditions, etc.), cochez une question ci-dessous, répondez-y et décochez un État. Une fois les cinq questions cochées, gagnez 1 XP et décochez toutes les questions.
 
 - [ ] Quel défaut ou échec de votre terre natale vous préoccupe encore ?
 - [ ] Quels héros ou monstres figurent dans les récits de votre terre natale ?
@@ -157,7 +157,7 @@ Lorsque vous sacrifiez rituellement quelque chose d'important aux gardiens de vo
 
 Options :
 - Posez une question au MJ concernant un ennemi ; il y répondra honnêtement.
-- Tous les participants au rituel décochent un état.
+- Tous les participants au rituel décochent un État.
 - Recevez une bénédiction proportionnelle à l'offrande faite ; demandez ce que vous voulez, le MJ dira ce que vous obtenez.
 
 - Sur un 6-, choisissez une option, mais les gardiens n'accepteront plus vos sacrifices tant que vous n'aurez pas satisfait une de leurs exigences ; cochez 1 XP et le MJ effectue une Manœuvre.
@@ -182,16 +182,16 @@ Vous éprouvez un besoin immense et redoutable qui vous pousse vers des sommets 
 
 *Exemples : la gloire et la renommée, les plaisirs charnels, le pouvoir sur autrui, les richesses et les biens, la fierté de mes ancêtres, le frisson du chaos, la destruction totale.*
 
-Vous souffrez de l'état supplémentaire « Insatisfait ». Cet état peut être coché, verrouillé ou décoché comme n'importe quel autre état ; la Manœuvre « Atteindre vos limites » ne s'applique que lorsqu'il est coché.
+Vous souffrez de l'État supplémentaire « Insatisfait ». Cet État peut être coché, verrouillé ou décoché comme n'importe quel autre État ; la Manœuvre « Atteindre vos limites » ne s'applique que lorsqu'il est coché.
 
-Tant que l'état « Insatisfait » est coché, vous subissez un désavantage à toutes les Manoeuvres qui ne visent pas à satisfaire votre appétit.
+Tant que l'État « Insatisfait » est coché, vous subissez un désavantage à toutes les Manoeuvres qui ne visent pas à satisfaire votre appétit.
 
-Lorsque vous cherchez à satisfaire votre appétit, demandez au MJ comment y parvenir ici et maintenant ; il vous l'indiquera, généralement en y associant un risque ou un coût. Une fois l'appétit assouvi, décochez l'état « Insatisfait ». S'il est verrouillé, vous ne pouvez le décocher qu'en cédant à un excès gratuit, impliquant généralement un coût et/ou un risque extrêmes.
+Lorsque vous cherchez à satisfaire votre appétit, demandez au MJ comment y parvenir ici et maintenant ; il vous l'indiquera, généralement en y associant un risque ou un coût. Une fois l'appétit assouvi, décochez l'État « Insatisfait ». S'il est verrouillé, vous ne pouvez le décocher qu'en cédant à un excès gratuit, impliquant généralement un coût et/ou un risque extrêmes.
 ### Savourer la victoire
 
-Lorsque vous assouvissez un appétit à l'extrême (détruire quelque chose de précieux, acquérir une immense renommée, amasser des richesses colossales, etc.), en plus de décocher l'état « Insatisfait », choisissez deux options :
+Lorsque vous assouvissez un appétit à l'extrême (détruire quelque chose de précieux, acquérir une immense renommée, amasser des richesses colossales, etc.), en plus de décocher l'État « Insatisfait », choisissez deux options :
 
-- Décocher un état supplémentaire
+- Décocher un État supplémentaire
 - Gagner 1 point de Profondeur avec un PJ qui vous a aidé à l'assouvir
 - Marquer 1 point d'expérience (XP)
 - Réécrire l'un de vos appétits
@@ -212,4 +212,4 @@ Tant que vous êtes Insatisfait, il vous suffit de satisfaire l'un de vos appét
 Lorsque vous cherchez à satisfaire votre appétit, précisez au MJ de quel appétit il s'agit avant qu'il ne vous indique comment vous y prendre.
 ### Fort comme un taureau
 
-Lorsque vous faites un effort intense pour vous libérer d'une contrainte ou d'une compulsion (physique ou mentale), vous pouvez cocher un état pour réussir automatiquement.
+Lorsque vous faites un effort intense pour vous libérer d'une contrainte ou d'une compulsion (physique ou mentale), vous pouvez cocher un État pour réussir automatiquement.
