@@ -33,18 +33,21 @@ Autrefois, j'étais ........
 # Manoeuvre de départ
 ## Changeforme
 
-Lorsque vous vous transformez en une bête que vous avez déjà rencontrée, décrivez votre nouvelle forme, choisissez une adaptation ci-dessous et lancez les dés +SAG. Si vous avez rencontré la bête avant le début de la partie, le MJ peut vous demander des précisions.
+Lorsque vous vous transformez en une bête que vous avez déjà rencontrée, décrivez votre nouvelle apparence, choisissez une adaptation ci-dessous et lancez les dés +SAG. Si vous avez rencontré cette bête avant le début de la partie, le MJ pourra vous demander des précisions.
 
-- rapide et agile — dégâts 1d6 #précis #corps-à-corps #proche
-- mobile et adapté au milieu — dégâts 1d4 #corps-à-corps, peut ☐ voler, ☐ nager ou ☐ creuser
-- petit ou camouflé — dégâts 1 #corps-à-corps. Vous avez l'avantage pour vous faufiler
-- robuste et fort — Armure 2, dégâts 1d8 #corps-à-corps #proche
+- mignonne mais étourdie — Votre CHA est de 2 et votre INT de -1 ; vous bénéficiez d’un avantage pour vous faufiler ; vous infligez 1d2 dégâts (morsure légère) #contact
 
-- Sur un 10+, cela fonctionne et vous bénéficiez des avantages de l'adaptation.
-- Sur un 7-9, cela fonctionne, mais le MJ vous indique ce qui dicte vos instincts ; cédez-y immédiatement ou cochez un État pour y résister.
-- Sur un 6-, cela fonctionne, mais vous en perdez temporairement le contrôle ; cochez 1 PX et le MJ effectue une Manœuvre.
+- agile mais fragile — Votre DEX est de 2 et votre FOR de -1 ; vous pouvez ☐ voler, ☐ nager, ☐ creuser ou ☐ vous déplacer rapidement ; vous infligez 1 dégât (griffure) #contact
 
-Sous votre forme animale, vous ne pouvez communiquer avec personne, sauf avec les autres PJ. Vous pouvez reprendre votre forme normale à tout moment tant que vous gardez le contrôle, mais vous devez obligatoirement le faire à la fin de la scène.
+- perspicace mais affamée — Votre INT est de 2 et votre SAG de -1 ; vous disposez d’une ouïe, d’une vue et d’un odorat accrus ; vous infligez 1d4 dégâts (morsure) #contact
+
+- puissante mais agressive — Votre FOR est de 2 et votre CHA de -1 ; vous bénéficiez d’une Armure de 1 (peau résistante) ; vous infligez 1d8 dégâts (griffes et morsures) #contact #proche
+
+- Sur un 10+, tout se passe à merveille.
+- Sur un 7-9, le MJ vous indique ce que vos instincts bestiaux vous poussent à faire ; vous pouvez céder à cette pulsion, ou cocher un État pour y résister.
+- Sur un 6-, vous prenez cette forme, mais perdez le contrôle de vous-même pour le moment ; cochez 1 PX et le MJ effectue une Manoeuvre.
+
+Sous cette forme, vous ne pouvez communiquer avec personne, à l’exception des autres PJ. Vous pouvez reprendre votre apparence initiale à tout moment, tant que vous gardez le contrôle ; vous devez obligatoirement le faire à la fin de la scène.
 # Equipement et apparence
 
 - Choisissez une arme (ou créez-en une nouvelle avec le MJ) :

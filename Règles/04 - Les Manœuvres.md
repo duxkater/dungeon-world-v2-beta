@@ -201,7 +201,7 @@ Lorsque vous entreprenez une action décisive alors que vous êtes Sans défense
 	- Sur un 6-, vous êtes trop blessé pour agir et mourrez avant la fin de la scène ; c’est vous qui décidez du moment. Quels sont vos derniers mots ?
 - Partir en beauté : prenez brièvement le contrôle de la scène, décrivez un ultime exploit que vous accomplissez, puis mourez.
 
->Être Sans défense ne signifie pas nécessairement être inconscient, mais vous ne pouvez rien entreprendre d’important (comme la plupart des Manœuvres) sans que cela soit considéré comme une « action décisive ». Vous pouvez peut-être parler, mais pas avec assez d’éloquence pour « Tirer les ficelles ». Vous pouvez peut-être vous souvenir de choses, mais pas assez pour « Étaler son savoir ».
+>Être Sans défense ne signifie pas nécessairement être inconscient, mais vous ne pouvez rien entreprendre d’important (comme la plupart des Manœuvres) sans que cela soit considéré comme une « action décisive ». Vous pouvez peut-être parler, mais pas avec assez d’éloquence pour Manipuler. Vous pouvez peut-être vous souvenir de choses, mais pas assez pour « Étaler son savoir ».
 
 >Lorsque vous « prenez brièvement le contrôle de la scène », vous décrivez comment votre personnage surmonte toutes les épreuves dans ses derniers instants. Vous devez tout de même rester cohérent et garder l’action dans le domaine du possible — ne vous envolez pas au hasard vers le soleil pour le transformer en licorne — mais, au-delà de cela, c’est à vous de choisir ce qui semble satisfaisant pour votre personnage au moment de mourir.
 ## Monter de niveau

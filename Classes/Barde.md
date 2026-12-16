@@ -32,18 +32,18 @@ Autrefois, j'étais ........
 # Manœuvre de départ
 ## Pratiquer votre art
 
-Vous vous exprimez et touchez les autres grâce à un talent artistique particulier. S'agit-il de cuisine, de musique, de poésie ou d'autre chose ? Lorsque vous présentez votre art devant un public, lancez les dés +CHA.
+Inspiration ☐ ☐ ☐
 
-- Sur un 10+, choisissez trois options parmi celles ci-dessous.
-- Sur un 7-9, choisissez-en deux.
-- Sur un 6-, vous estimez que votre prestation a été désastreuse ; choisissez une option ci-dessous, mais cochez un État. Vous pouvez choisir une même option plusieurs fois. Une option choisie plus d'une fois doit s'appliquer à un nouveau membre du public.
+Vous maîtrisez un art de la scène. S’agit-il de cuisine, de musique, de poésie, ou d’autre chose ?
 
-Options :
+Une fois par scène, lorsque vous faites une brève démonstration de votre art, videz la jauge d’Inspiration, puis cochez un nombre de cases égal à votre valeur de CHA. Vous pouvez décocher une case à tout moment pour accorder l’un des avantages suivants à un allié qui peut vous voir ou vous entendre :
 
-- Émouvoir — Un membre du public décoche un État marqué.
-- Tisser des liens — Un PJ membre du public marque 1 point de Profondeur avec vous.
-- Créer — Récupérez une utilisation d'Aperçu de votre art.
-- Éblouir — Un PNJ membre du public vous offre un cadeau ou tente de vous rencontrer en privé (au choix du MJ).
+- Retrouver son courage — récupérer 1 PV
+- Oublier ses tourments — ignorer le malus lié à un état
+- Aller de l’avant — obtenir +1 à un jet (Manœuvre ou dégâts)
+
+Lorsque vous imprégnez une prestation complète de la magie primordiale de la création, vous pouvez Lancer un sort (en ajoutant votre CHA) pour influencer autrui ou créer des illusions. Votre option spécifique sur un résultat de 7-9 est :
+- Plonger les esprits dans la mélancolie ; décochez une case d’Inspiration.
 # Equipement et apparence
 
 - Choisissez une arme (ou créez en une avec le MJ) :
